@@ -1,0 +1,15 @@
+{
+  "name": "typescript-task3",
+  "version": "1.0.0",
+  "description": "TypeScript homework",
+  "homepage": "https://dasacehlata-dot.github.io/TypeScript3/",
+  "scripts": {
+    "build": "tsc",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "typescript": "^5.9.3"
+  }
+}
